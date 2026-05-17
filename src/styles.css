@@ -1,1 +1,26 @@
-/* You can add global styles to this file, and also import other style files */
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Urbanist:wght@400;700&display=swap');
+
+/* ブランドカラーの定義 */
+:root {
+  --bg-navy: #000b1a;         /* 深いネイビー */
+  --accent-orange: #ff8c00;   /* ロゴのオレンジ */
+  --text-white: #ffffff;
+  --text-muted: #cbd5e1;
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --card-border: rgba(255, 255, 255, 0.08);
+}
+
+/* 全体のリセット（崩れ防止） */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-navy);
+  color: var(--text-white);
+  font-family: 'Urbanist', 'Noto Sans JP', sans-serif;
+  overflow-x: hidden;
+}

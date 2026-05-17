@@ -1,0 +1,208 @@
+/* HEADER */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: rgba(0, 11, 26, 0.85);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  .header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .logo-text {
+    font-weight: 700;
+    font-size: 1.1rem;
+    letter-spacing: 3px;
+    color: var(--text-white);
+  }
+  .nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s;
+  }
+  .nav a:hover {
+    color: var(--accent-orange);
+  }
+  
+  /* HERO SECTION */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 140px 20px 80px;
+    text-align: center;
+    background: radial-gradient(circle at 50% 40%, rgba(255, 140, 0, 0.08) 0%, transparent 50%);
+  }
+  .hero-content {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* 💡 前面に出てくる大きなロゴのスタイル設定 */
+  .hero-logo-wrapper {
+    width: 100%;
+    max-width: 380px; /* パソコンでのロゴの最大横幅 */
+    margin-bottom: 30px;
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.5)); /* ロゴに立体的な影をつける */
+  }
+  .hero-logo {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  
+  .hero-sub {
+    color: var(--accent-orange);
+    font-weight: 700;
+    letter-spacing: 5px;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+  }
+  .hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+  }
+  .orange-text {
+    color: var(--accent-orange);
+  }
+  .hero-desc {
+    color: var(--text-muted);
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    line-height: 1.6;
+    max-width: 600px;
+  }
+  .cta-button {
+    background: linear-gradient(90deg, #ff8c00, #ff5500);
+    color: white;
+    border: none;
+    padding: 18px 40px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 10px 30px rgba(255, 140, 0, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 40px rgba(255, 140, 0, 0.5);
+  }
+  
+  /* BUSINESS SECTION */
+  .services-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 20px;
+  }
+  .section-title {
+    font-size: 2rem;
+    text-align: center;
+    margin-bottom: 60px;
+    letter-spacing: 2px;
+  }
+  .section-title::after {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 3px;
+    background: var(--accent-orange);
+    margin: 15px auto 0;
+  }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+  }
+  .service-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    padding: 45px 30px;
+    border-radius: 24px;
+    transition: transform 0.3s, border-color 0.3s;
+    position: relative;
+  }
+  .service-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 140, 0, 0.3);
+  }
+  .service-card.featured {
+    border-color: rgba(255, 140, 0, 0.4);
+    background: linear-gradient(180deg, rgba(255, 140, 0, 0.02) 0%, rgba(255, 140, 0, 0) 100%);
+  }
+  .card-icon {
+    font-size: 2.5rem;
+    color: var(--accent-orange);
+    margin-bottom: 25px;
+  }
+  .service-card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 15px;
+  }
+  .service-card p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  .badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: var(--accent-orange);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 50px;
+  }
+  
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    padding: 60px;
+    color: rgba(255, 255, 255, 0.25);
+    font-size: 0.85rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+  }
+  
+  /* RESPONSIVE (スマホでも絶対に崩さない) */
+  @media (max-width: 768px) {
+    .hero-logo-wrapper {
+      max-width: 260px; /* スマホではロゴを少し小さくして綺麗に収める */
+      margin-bottom: 20px;
+    }
+    .hero-title {
+      font-size: 2.4rem;
+    }
+    .hero-desc {
+      font-size: 1rem;
+    }
+    .cta-button {
+      padding: 16px 32px;
+      font-size: 1rem;
+      width: 100%;
+    }
+    .services-grid {
+      grid-template-columns: 1fr;
+    }
+    .service-card {
+      padding: 35px 25px;
+    }
+  }
